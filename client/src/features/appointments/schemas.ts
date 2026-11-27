@@ -1,0 +1,2 @@
+// appointments: Zod schemas
+export {};

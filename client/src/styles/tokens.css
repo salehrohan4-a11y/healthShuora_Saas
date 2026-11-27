@@ -1,0 +1,24 @@
+/* DevShuora brand: navy #02295C + teal #00B8C4 (sampled from logo) */
+:root {
+  --navy-950: #01142e; --navy-900: #011c40; --navy-800: #02295c; --navy-700: #0a3d80;
+  --teal-500: #00b8c4; --teal-600: #009aa8; --teal-100: #c9f1f4; --teal-50: #e8f9fa;
+
+  --canvas: #f3f6fb; --surface: #ffffff; --border: #dde5f0;
+  --ink: #0b1b33; --ink-muted: #5b6b84;
+
+  --primary: var(--navy-800); --primary-hover: var(--navy-700); --primary-fg: #ffffff;
+  --accent: var(--teal-500); --accent-soft: var(--teal-50); --accent-ink: var(--teal-600);
+
+  --sidebar-bg: var(--navy-900); --sidebar-ink: #b7c4da;
+  --shadow-card: 0 1px 2px rgba(2, 41, 92, 0.06), 0 4px 16px rgba(2, 41, 92, 0.05);
+}
+.dark {
+  --canvas: #071326; --surface: #0d1c36; --border: #1c3157;
+  --ink: #e6edf7; --ink-muted: #8fa1bd;
+
+  --primary: var(--teal-500); --primary-hover: #2acbd6; --primary-fg: #01142e;
+  --accent: var(--teal-500); --accent-soft: rgba(0, 184, 196, 0.14); --accent-ink: #4fdbe4;
+
+  --sidebar-bg: #050f22;
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.4);
+}

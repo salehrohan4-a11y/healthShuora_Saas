@@ -1,0 +1,2 @@
+// consultations: Zod schemas
+export {};
